@@ -1,0 +1,1 @@
+[**Known issues**](https://github.com/uglide/RedisDesktopManager/wiki/Known-issues)
