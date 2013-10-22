@@ -1,5 +1,5 @@
 
-####[Install and Run](https://github.com/uglide/RedisDesktopManager/wiki/Install-and-Run)
+[Install and Run](https://github.com/uglide/RedisDesktopManager/wiki/Install-and-Run)
 
 [**Known issues**](https://github.com/uglide/RedisDesktopManager/wiki/Known-issues)
 
