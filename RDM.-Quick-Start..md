@@ -1,6 +1,7 @@
+### **How to start using RDM**
 {F8}
 
- After you install RDM the first you need to do in order to start using it is create Connection to your Redis server. On the main screen press button Connect to Redis Server. 
+After you [install](https://github.com/uglide/RedisDesktopManager/wiki/Install-and-Run)  RDM the first you need to do in order to start using it is create Connection to your Redis server. On the main screen press button Connect to Redis Server. 
 
 {F12}
 
