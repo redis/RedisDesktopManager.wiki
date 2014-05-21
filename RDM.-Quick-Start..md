@@ -6,10 +6,9 @@ On the first tab Connection Settings put general info regarding connection that 
 ![](http://redisdesktop.com/docs/1.jpg)
 
 The next tab is supposed to allow you using SSH tunnel. It's useful if your redis server is not accessible via your local network.
+To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use plain password or openssh private key. 
 
 ![](http://redisdesktop.com/docs/2.jpg)
-
-To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use plain password or openssh private key. 
 
 Use the next tab Advanced settings in order to setup Namespace separator or other settings. 
 ![](http://redisdesktop.com/docs/3.jpg)
