@@ -5,13 +5,16 @@ After you [install](https://github.com/uglide/RedisDesktopManager/wiki/Install-a
 On the first tab Connection Settings put general info regarding connection that you are creating.  
 ![](http://redisdesktop.com/docs/1.jpg)
 
+
 The next tab is supposed to allow you using SSH tunnel. It's useful if your redis server is not accessible via your local network.
 To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use plain password or openssh private key. 
 
 ![](http://redisdesktop.com/docs/2.jpg)
 
+
 Use the next tab Advanced settings in order to setup Namespace separator or other settings. 
 ![](http://redisdesktop.com/docs/3.jpg)
+
 
 Now you can test connection or create connection right away. 
 
@@ -20,4 +23,5 @@ Congratulations, now you connected to your Redis Server. You should see somethin
 
 
 Click on connection and expand keys. By clicking the right button you can see console menu and manage your connection from there. 
+
 ![](http://redisdesktop.com/docs/5.jpg)
