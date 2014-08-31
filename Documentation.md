@@ -1,6 +1,6 @@
 [**Install and Run**](https://github.com/uglide/RedisDesktopManager/wiki/Install-and-Run)
 
-[** Quick Start**](https://github.com/uglide/RedisDesktopManager/wiki/Quick-Start)
+[**Quick Start**](https://github.com/uglide/RedisDesktopManager/wiki/Quick-Start)
 
 [**Supported Redis versions**](https://github.com/uglide/RedisDesktopManager/wiki/Supported-Redis-Versions)
 
