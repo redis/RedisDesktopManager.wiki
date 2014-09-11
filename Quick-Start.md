@@ -4,10 +4,10 @@ After you [install](https://github.com/uglide/RedisDesktopManager/wiki/Install-a
 
 On the first tab Connection Settings put general info regarding connection that you are creating.  
 ![](http://redisdesktop.com/docs/1.jpg)
-
-
-  - comment:  Please give an example of how to fill out the fields (what is the Auth field for?).
-
+* **Name** - name of new connection
+* **Host** - redis-server host (example: localhost)
+* **Port** - redis-server port (example: 6379)
+* **Auth** - redis-server authentication passowrd ([http://redis.io/commands/AUTH](http://redis.io/commands/AUTH))
 
 
 The next tab is supposed to allow you using SSH tunnel. It's useful if your redis server is not accessible via your local network.
