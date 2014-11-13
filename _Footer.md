@@ -1,0 +1,1 @@
+#[Important update ![](http://glide.name/wp-content/uploads/2014/11/Screenshot-from-2014-11-12-104401.png)](http://bit.ly/1sDsuug "Redis Desktop Manager 1.0")
