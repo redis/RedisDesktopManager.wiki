@@ -9,7 +9,7 @@ cd ./rdm
 
 #### Build deps (ONLY FOR Ubuntu and OSX)
 `
-cd ./src
+cd ./src &&
 ./configure
 `
 
