@@ -8,6 +8,7 @@ cd ./rdm
 2. Install
 
 #### Build deps (ONLY FOR Ubuntu and OSX)
+Note: Tested on Ubuntu 14.04
 `
 cd ./src &&
 ./configure
