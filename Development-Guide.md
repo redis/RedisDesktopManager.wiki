@@ -1,6 +1,6 @@
 #### Get source
 `
-git clone --recursive https://github.com/uglide/RedisDesktopManager.git rdm
+git clone --recursive https://github.com/uglide/RedisDesktopManager.git rdm &&
 cd ./rdm
 `
 #### Install Qt 5.3
