@@ -17,3 +17,9 @@ cd ./src &&
 
 #### Open project in Qt Creator
 Open ./src/rdm.pro in Qt Creator
+
+### Generate test data
+Open RDM console or redis-cli and execute:
+`
+eval "for index = 0,10000 do redis.call('HSET', 'test_large_hash', index, index) end" 0
+`
