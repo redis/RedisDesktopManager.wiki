@@ -7,7 +7,7 @@ On the first tab Connection Settings put general info regarding connection that 
 * **Name** - name of new connection
 * **Host** - redis-server host (example: localhost)
 * **Port** - redis-server port (example: 6379)
-* **Auth** - redis-server authentication passowrd ([http://redis.io/commands/AUTH](http://redis.io/commands/AUTH))
+* **Auth** - redis-server authentication password ([http://redis.io/commands/AUTH](http://redis.io/commands/AUTH))
 
 
 The next tab is supposed to allow you using SSH tunnel. It's useful if your redis server is not accessible via your local network.
