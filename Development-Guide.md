@@ -3,7 +3,11 @@
 git clone --recursive https://github.com/uglide/RedisDesktopManager.git rdm &&
 cd ./rdm
 `
-#### Install Qt 5.3
+#### Install Visual Studio Express 2012 (ONLY FOR Windows)
+Download and Install 
+http://www.microsoft.com/en-in/download/details.aspx?id=34673
+
+#### Install Qt 5.4
 1. Download online installer [http://www.qt.io/download-open-source/#section-2](http://www.qt.io/download-open-source/#section-2)
 2. Install
 
