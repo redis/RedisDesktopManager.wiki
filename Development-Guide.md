@@ -7,6 +7,8 @@ cd ./rdm
 Download and Install 
 http://www.microsoft.com/en-in/download/details.aspx?id=34673
 
+**Note:** Version of Visual Studio is important, because RDM has prebuilded windows libraries only for msvc2012.
+
 #### Install Qt 5.4
 1. Download online installer [http://www.qt.io/download-open-source/#section-2](http://www.qt.io/download-open-source/#section-2)
 2. Install
