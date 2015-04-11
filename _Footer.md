@@ -1,1 +1,1 @@
----
+#### Ask for help in [gitter chat](https://gitter.im/uglide/RedisDesktopManager)
