@@ -4,8 +4,6 @@ Welcome to the RedisDesktopManager wiki!
 
 [**Quick Start**](https://github.com/uglide/RedisDesktopManager/wiki/Quick-Start)
 
-[**Supported Redis versions**](https://github.com/uglide/RedisDesktopManager/wiki/Supported-Redis-Versions)
-
-[**List of unsupported console commands**](https://github.com/uglide/RedisDesktopManager/wiki/List-of-unsupported-console-commands)
+[**Development Guide**](https://github.com/uglide/RedisDesktopManager/wiki/Development-Guide)
 
 [**Known issues**](https://github.com/uglide/RedisDesktopManager/wiki/Known-issues)
