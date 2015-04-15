@@ -3,6 +3,15 @@
 2. Run downloaded installer
 
 ### Mac OS X ###
+#### Homebrew cask
+```
+# Install Homebrew cask
+brew install caskroom/cask/brew-cask 
+
+# Install Redis Desktop Manager aka RDM
+brew cask install rdm 
+```
+#### Manual install
 1. Download dmg image from [http://redisdesktop.com/download](http://redisdesktop.com/download)
 2. Mount dmg image
 3. Run rdm.app
