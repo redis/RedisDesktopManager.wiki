@@ -25,5 +25,9 @@ brew cask install rdm
 
 After installation Redis Desktop Manager will be available in main menu.
 
+### ArchLinux ####
+Unofficial package - https://aur.archlinux.org/packages/redis-desktop-manager/
+
 ### Other Linux ###
+
 You can [build Redis Desktop Manager from source](https://github.com/uglide/RedisDesktopManager/wiki/Build-from-source).
