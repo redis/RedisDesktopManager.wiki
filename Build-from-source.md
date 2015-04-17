@@ -5,18 +5,16 @@
 ## Build on Linux
 ### Ubuntu
 ```
-sudo add-apt-repository --yes ppa:beineri/opt-qt541
-sudo apt-get update
-sudo apt-get install qt54base qt54imageformats qt54tools qt54xmlpatterns -y
-sudo apt-get install g++ libssl1.0.0 libssh2-1-dev -y
-source /opt/qt54/bin/qt54-env.sh
 cd src/
 ./configure
-make
-sudo make install
+source /opt/qt54/bin/qt54-env.sh && make && sudo make install
 ```
 ### Fedora
-TBD
+```
+cd src/
+./configure
+qmake-qt5 && make && sudo make install
+```
 
 
 ## Build on OS X
