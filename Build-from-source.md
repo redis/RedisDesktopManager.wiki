@@ -8,12 +8,16 @@
 cd src/
 ./configure
 source /opt/qt54/bin/qt54-env.sh && make && sudo make install
+cd /usr/share/redis-desktop-manager/bin
+mv qt.conf qt.backup
 ```
 ### Fedora
 ```
 cd src/
 ./configure
 qmake-qt5 && make && sudo make install
+cd /usr/share/redis-desktop-manager/bin
+mv qt.conf qt.backup
 ```
 
 
