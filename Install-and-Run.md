@@ -1,4 +1,9 @@
 ### Windows ###
+#### Install via Chocolatey
+```
+choco install redis-desktop-manager
+```
+#### Manual install
 1. Download Windows Installer from [http://redisdesktop.com/download](http://redisdesktop.com/download)
 2. Run downloaded installer
 
