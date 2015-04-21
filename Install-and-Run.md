@@ -1,4 +1,4 @@
-### Windows ###
+## Windows
 #### Install via Chocolatey
 ```
 choco install redis-desktop-manager
@@ -7,7 +7,7 @@ choco install redis-desktop-manager
 1. Download Windows Installer from [http://redisdesktop.com/download](http://redisdesktop.com/download)
 2. Run downloaded installer
 
-### Mac OS X ###
+## Mac OS X
 #### Homebrew cask
 ```
 # Install Homebrew cask
@@ -21,7 +21,7 @@ brew cask install rdm
 2. Mount dmg image
 3. Run rdm.app
 
-### Ubuntu & Debian ###
+## Ubuntu
 1. Download Debian Package from  [http://redisdesktop.com/download](http://redisdesktop.com/download)
 2. Install package:
     `dpkg -i redis-desktop-manager_X.X.X_i386.deb`
@@ -30,12 +30,12 @@ brew cask install rdm
 
 After installation Redis Desktop Manager will be available in main menu.
 
-### Fedora ###
+## Fedora
 [Build from source](https://github.com/uglide/RedisDesktopManager/wiki/Build-from-source#fedora) with automated bash script
 
-### ArchLinux ####
+## ArchLinux
 Unofficial package - https://aur.archlinux.org/packages/redis-desktop-manager/
 
-### Other Linux ###
+## Other Linux
 
 You can [build Redis Desktop Manager from source](https://github.com/uglide/RedisDesktopManager/wiki/Build-from-source).
