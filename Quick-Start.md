@@ -1,11 +1,11 @@
 # **How to start using RDM**
-1. Connect to local or public redis-server
-2. Connect to public redis-server with SSL <br />
-  2.1 Windows Azure Redis Cache <br />
+1. [Connect to local or public redis-server](#connect-to-local-or-public-redis-server)
+2. [Connect to public redis-server with SSL](#connect-to-public-redis-server-with-ssl) <br /> 
+  2.1 [Windows Azure Redis Cache](#windows-azure-redis-cache) <br />
   2.2 Redislabs <br />
-3. Connect to private redis-server via SSH tunnel
-4. Advanced connection settings
-5. Test connection
+3. [Connect to private redis-server via SSH tunnel](#connect-to-private-redis-server-via-ssh-tunnel)
+4. [Advanced connection settings](#advanced-connection-settings)
+5. [Next steps](#next-steps)
 
 ***
 
@@ -34,7 +34,10 @@ If you want to connect to redis-server with SSL you need to enable SSL on second
 ```
 openssl x509 -in <(openssl s_client -connect YOUR_SERVER:YOUR_SSL_PORT -prexit 2>/dev/null)
 ```
-4. Provide path to azure.pem file on SSL tab:
+4. Provide path to azure.pem file on SSL tab in Public key field
+
+### Redislabs
+**TBD**
 
 ## Connect to private redis-server via SSH tunnel
 SSH tab is supposed to allow you using SSH tunnel. It's useful if your redis-server is not publicly accessible via a network.
@@ -49,7 +52,7 @@ Use the next tab Advanced settings in order to setup Namespace separator or othe
 
 <img src="http://redisdesktop.com/docs/rdm_advanced_settings.png" height="400" />
 
-## Test connection
+## Next steps
 Now you can test connection or create connection right away. 
 
 Congratulations, now you connected to your Redis Server. You should see something similar to what we showed on our screen.
