@@ -3,7 +3,9 @@
 2. [Connect to public redis-server with SSL](#connect-to-public-redis-server-with-ssl) <br /> 
   2.1 [Windows Azure Redis Cache](#windows-azure-redis-cache) <br />
   2.2 [Redislabs](#redislabs) <br />
-3. [Connect to private redis-server via SSH tunnel](#connect-to-private-redis-server-via-ssh-tunnel)\
+3. [Connect to private redis-server via SSH tunnel](#connect-to-private-redis-server-via-ssh-tunnel)
+  3.1 Basic SSH tunneling
+  3.2 Advanced SSH tunneling 
 4. [Connect to UNIX socket](#connect-to-unix-socket)
 5. [Advanced connection settings](#advanced-connection-settings)
 6. [Next steps](#next-steps)
@@ -24,7 +26,7 @@ On the first tab Connection Settings put general info regarding connection that 
 * **Auth** - redis-server authentication password ([http://redis.io/commands/AUTH](http://redis.io/commands/AUTH))
 
 ## Connect to public redis-server with SSL
-If you want to connect to redis-server with SSL you need to enable SSL on second tab.
+If you want to connect to redis-server with SSL you need to enable SSL on the second tab.
 
 <img src="http://redisdesktop.com/docs/rdm_ssl.png" height="400" />
 
@@ -41,11 +43,18 @@ openssl x509 -in <(openssl s_client -connect YOUR_SERVER:YOUR_SSL_PORT -prexit 2
 **TBD**
 
 ## Connect to private redis-server via SSH tunnel
+### Basic SSH tunneling
 SSH tab is supposed to allow you using SSH tunnel. It's useful if your redis-server is not publicly accessible via a network.
 To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use a plain password or openssh private key. 
 
 
 <img src="http://redisdesktop.com/docs/rdm_ssh.png" height="400" />
+
+### Advanced SSH tunneling
+If you need advanced SSH tunneling you should setup SSH tunnel manually and connect via localhost:
+```
+ssh SSH_HOST -L 7000:localhost:6379
+```
 
 ## Connect to UNIX socket
 
