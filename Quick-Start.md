@@ -3,9 +3,10 @@
 2. [Connect to public redis-server with SSL](#connect-to-public-redis-server-with-ssl) <br /> 
   2.1 [Windows Azure Redis Cache](#windows-azure-redis-cache) <br />
   2.2 [Redislabs](#redislabs) <br />
-3. [Connect to private redis-server via SSH tunnel](#connect-to-private-redis-server-via-ssh-tunnel)
-4. [Advanced connection settings](#advanced-connection-settings)
-5. [Next steps](#next-steps)
+3. [Connect to private redis-server via SSH tunnel](#connect-to-private-redis-server-via-ssh-tunnel)\
+4. Connect to UNIX socket
+5. [Advanced connection settings](#advanced-connection-settings)
+6. [Next steps](#next-steps)
 
 ***
 
@@ -45,6 +46,14 @@ To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security
 
 
 <img src="http://redisdesktop.com/docs/rdm_ssh.png" height="400" />
+
+## Connect to UNIX socket
+
+Redis Desktop Manager [doesn't support UNIX sockets](https://github.com/uglide/RedisDesktopManager/issues/1751) directly, but you can use redirecting of local socket to the unix domain socket, for instance with [socat](http://sourceforge.net/projects/socat):
+
+```
+socat -v tcp-l:6379,reuseaddr,fork unix:/tmp/redis.sock
+```
 
 ## Advanced connection settings
 Use the next tab Advanced settings in order to setup Namespace separator or other settings. 
