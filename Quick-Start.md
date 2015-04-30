@@ -24,7 +24,8 @@ On the first tab Connection Settings put general info regarding connection that 
 
 ## Connect to public redis-server with SSL
 If you want to connect to redis-server with SSL you need to enable SSL on second tab.
-![](http://redisdesktop.com/docs/rdm_ssl.png)
+
+<img src="http://redisdesktop.com/docs/rdm_ssl.png" height="400" />
 
 ### Windows Azure Redis Cache
 1. Copy Primary key from Azure Portal to AUTH field on first tab
@@ -36,14 +37,17 @@ openssl x509 -in <(openssl s_client -connect YOUR_SERVER:YOUR_SSL_PORT -prexit 2
 4. Provide path to azure.pem file on SSL tab:
 
 ## Connect to private redis-server via SSH tunnel
-SSH tab is supposed to allow you using SSH tunnel. It's useful if your redis-server is not publicly accessible via network.
-To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use plain password or openssh private key. 
+SSH tab is supposed to allow you using SSH tunnel. It's useful if your redis-server is not publicly accessible via a network.
+To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use a plain password or openssh private key. 
 
-![](http://redisdesktop.com/docs/rdm_ssh.png)
+
+<img src="http://redisdesktop.com/docs/rdm_ssh.png" height="400" />
 
 ## Advanced connection settings
 Use the next tab Advanced settings in order to setup Namespace separator or other settings. 
-![](http://redisdesktop.com/docs/rdm_advanced_settings.png)
+
+
+<img src="http://redisdesktop.com/docs/rdm_advanced_settings.png" height="400" />
 
 ## Test connection
 Now you can test connection or create connection right away. 
@@ -52,6 +56,4 @@ Congratulations, now you connected to your Redis Server. You should see somethin
 ![](http://redisdesktop.com/docs/rdm_main2.png)
 
 
-Click on connection and expand keys. By clicking the right button you can see console menu and manage your connection from there. 
-
-![](http://redisdesktop.com/docs/5.jpg)
+Click on the connection and expand keys. By clicking the right button, you can see console menu and manage your connection from there. 
