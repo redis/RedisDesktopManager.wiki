@@ -4,7 +4,7 @@
   2.1 [Windows Azure Redis Cache](#windows-azure-redis-cache) <br />
   2.2 [Redislabs](#redislabs) <br />
 3. [Connect to private redis-server via SSH tunnel](#connect-to-private-redis-server-via-ssh-tunnel)\
-4. Connect to UNIX socket
+4. [Connect to UNIX socket](#connect-to-unix-socket)
 5. [Advanced connection settings](#advanced-connection-settings)
 6. [Next steps](#next-steps)
 
