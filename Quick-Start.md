@@ -12,7 +12,7 @@
 
 After you [install](https://github.com/uglide/RedisDesktopManager/wiki/Install-and-Run)  RDM the first you need to do in order to start using it is create Connection to your Redis server. On the main screen press button **Connect to Redis Server**. 
 
-![](http://redisdesktop.com/docs/1.jpg)
+![](http://redisdesktop.com/docs/rdm_main.png)
 
 ## Connect to local or public redis-server
 On the first tab Connection Settings put general info regarding connection that you are creating.  
@@ -24,6 +24,7 @@ On the first tab Connection Settings put general info regarding connection that 
 
 ## Connect to public redis-server with SSL
 If you want to connect to redis-server with SSL you need to enable SSL on second tab.
+![](http://redisdesktop.com/docs/rdm_ssl.png)
 
 ### Windows Azure Redis Cache
 1. Copy Primary key from Azure Portal to AUTH field on first tab
@@ -31,24 +32,23 @@ If you want to connect to redis-server with SSL you need to enable SSL on second
 3. Retrieve current Azure public key and save in azure.pem file:
 ```
 openssl x509 -in <(openssl s_client -connect YOUR_SERVER:YOUR_SSL_PORT -prexit 2>/dev/null)
-```
-4. Provide path to azure.pem file on SSL tab:
+```4. Provide path to azure.pem file on SSL tab:
 
 ## Connect to private redis-server via SSH tunnel
 SSH tab is supposed to allow you using SSH tunnel. It's useful if your redis-server is not publicly accessible via network.
 To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use plain password or openssh private key. 
 
-![](http://redisdesktop.com/docs/2.jpg)
+![](http://redisdesktop.com/docs/rdm_ssh.png)
 
 ## Advanced connection settings
 Use the next tab Advanced settings in order to setup Namespace separator or other settings. 
-![](http://redisdesktop.com/docs/3.jpg)
+![](http://redisdesktop.com/docs/rdm_advanced_settings.png)
 
 ## Test connection
 Now you can test connection or create connection right away. 
 
 Congratulations, now you connected to your Redis Server. You should see something similar to what we showed on our screen.
-![](http://redisdesktop.com/docs/4.jpg)
+![](http://redisdesktop.com/docs/rdm_main2.png)
 
 
 Click on connection and expand keys. By clicking the right button you can see console menu and manage your connection from there. 
