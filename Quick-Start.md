@@ -1,25 +1,50 @@
-### **How to start using RDM**
+# **How to start using RDM**
+1. Connect to local or public redis-server
+2. Connect to public redis-server with SSL <br />
+  2.1 Windows Azure Redis Cache <br />
+  2.2 Redislabs <br />
+3. Connect to private redis-server via SSH tunnel
+4. Advanced connection settings
+5. Test connection
 
-After you [install](https://github.com/uglide/RedisDesktopManager/wiki/Install-and-Run)  RDM the first you need to do in order to start using it is create Connection to your Redis server. On the main screen press button Connect to Redis Server. 
+***
 
-On the first tab Connection Settings put general info regarding connection that you are creating.  
+
+After you [install](https://github.com/uglide/RedisDesktopManager/wiki/Install-and-Run)  RDM the first you need to do in order to start using it is create Connection to your Redis server. On the main screen press button **Connect to Redis Server**. 
+
 ![](http://redisdesktop.com/docs/1.jpg)
-* **Name** - name of new connection
+
+## Connect to local or public redis-server
+On the first tab Connection Settings put general info regarding connection that you are creating.  
+
+* **Name** - name of new connection (example: my_local_redis)
 * **Host** - redis-server host (example: localhost)
 * **Port** - redis-server port (example: 6379)
 * **Auth** - redis-server authentication password ([http://redis.io/commands/AUTH](http://redis.io/commands/AUTH))
 
+## Connect to public redis-server with SSL
+If you want to connect to redis-server with SSL you need to enable SSL on second tab.
 
-The next tab is supposed to allow you using SSH tunnel. It's useful if your redis server is not accessible via your local network.
+### Windows Azure Redis Cache
+1. Copy Primary key from Azure Portal to AUTH field on first tab
+2. Also Copy SSL port  to Port field on first tab
+3. Retrieve current Azure public key and save in azure.pem file:
+```
+openssl x509 -in <(openssl s_client -connect YOUR_SERVER:YOUR_SSL_PORT -prexit 2>/dev/null)
+```
+4. Provide path to azure.pem file on SSL tab:
+
+## Connect to private redis-server via SSH tunnel
+SSH tab is supposed to allow you using SSH tunnel. It's useful if your redis-server is not publicly accessible via network.
 To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use plain password or openssh private key. 
 
 ![](http://redisdesktop.com/docs/2.jpg)
 
-
+## Advanced connection settings
 Use the next tab Advanced settings in order to setup Namespace separator or other settings. 
 ![](http://redisdesktop.com/docs/3.jpg)
 
-
+## Test connection
 Now you can test connection or create connection right away. 
 
 Congratulations, now you connected to your Redis Server. You should see something similar to what we showed on our screen.
