@@ -2,7 +2,7 @@
 1. [Connect to local or public redis-server](#connect-to-local-or-public-redis-server)
 2. [Connect to public redis-server with SSL](#connect-to-public-redis-server-with-ssl) <br /> 
   2.1 [Windows Azure Redis Cache](#windows-azure-redis-cache) <br />
-  2.2 Redislabs <br />
+  2.2 [Redislabs](#redislabs) <br />
 3. [Connect to private redis-server via SSH tunnel](#connect-to-private-redis-server-via-ssh-tunnel)
 4. [Advanced connection settings](#advanced-connection-settings)
 5. [Next steps](#next-steps)
