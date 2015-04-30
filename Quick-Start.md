@@ -26,7 +26,7 @@ On the first tab Connection Settings put general info regarding connection that 
 * **Auth** - redis-server authentication password ([http://redis.io/commands/AUTH](http://redis.io/commands/AUTH))
 
 ## Connect to public redis-server with SSL
-If you want to connect to redis-server with SSL you need to enable SSL on the second tab.
+If you want to connect to redis-server with SSL you need to enable SSL on the second tab and provide a public key in PEM format. Bellow you can find instructions for particular cloud services.
 
 <img src="http://redisdesktop.com/docs/rdm_ssl.png" height="400" />
 
