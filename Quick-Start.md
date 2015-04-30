@@ -32,7 +32,8 @@ If you want to connect to redis-server with SSL you need to enable SSL on second
 3. Retrieve current Azure public key and save in azure.pem file:
 ```
 openssl x509 -in <(openssl s_client -connect YOUR_SERVER:YOUR_SSL_PORT -prexit 2>/dev/null)
-```4. Provide path to azure.pem file on SSL tab:
+```
+4. Provide path to azure.pem file on SSL tab:
 
 ## Connect to private redis-server via SSH tunnel
 SSH tab is supposed to allow you using SSH tunnel. It's useful if your redis-server is not publicly accessible via network.
