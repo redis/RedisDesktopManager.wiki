@@ -12,4 +12,18 @@ eval "for index = 0,100000 do redis.call('SADD', 'test_large_set', index) end" 0
 eval "for index = 0,100000 do redis.call('LPUSH', 'test_large_list', index) end" 0
 ```
 
+### App profiling
+
+```
+sudo apt-get install valgrind
+sudo add-apt-repository ppa:kubuntu-ppa/backports 
+sudo apt-get update
+sudo apt-get install massif-visualizer
+
+export LD_LIBRARY_PATH="/usr/share/redis-desktop-manager/lib":$LD_LIBRARY_PATH
+valgrind --tool=massif --massif-out-file=rdm.massif /usr/share/redis-desktop-manager/bin/rdm
+
+```
+
+
 ### Fix bugs or implement whatever you want :)
