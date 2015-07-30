@@ -3,3 +3,6 @@ You get this error if connection error occurred, or if you use unofficial port o
  
 #### Black screen instead of Welcome tab on Windows under VirtualBox
 Copy this dll to RDM installation folder https://yadi.sk/d/TbFMlTTuUFUg9
+
+#### Graphical glitches on Ubuntu (RDM 0.7.9+)
+It's the well-known problem of Qt Quick components.
