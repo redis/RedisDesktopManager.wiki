@@ -34,10 +34,12 @@ If you want to connect to redis-server with SSL you need to enable SSL on the se
 1. Copy Primary key from Azure Portal to AUTH field on first tab
 2. Also Copy SSL port  to Port field on first tab
 3. Retrieve current Azure public key and save in azure.pem file:
-```
-openssl x509 -in <(openssl s_client -connect YOUR_SERVER:YOUR_SSL_PORT -prexit 2>/dev/null)
-```
-4. Provide path to azure.pem file on SSL tab in Public key field
+
+```openssl x509 -in <(openssl s_client -connect YOUR_SERVER:YOUR_SSL_PORT -prexit 2>/dev/null)```
+
+*NOTE for Windows users:* The easiest way to run this command in Windows - MSYS2
+
+4 Provide path to azure.pem file on SSL tab in Public key field
 
 ### Redislabs
 **TBD**
