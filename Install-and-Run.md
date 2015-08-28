@@ -34,7 +34,7 @@ After installation Redis Desktop Manager will be available in main menu.
 [Build from source](https://github.com/uglide/RedisDesktopManager/wiki/Build-from-source#fedora) with automated bash script
 
 ## ArchLinux
-Unofficial package - https://aur.archlinux.org/packages/redis-desktop-manager/
+Unofficial package - https://aur.archlinux.org/packages/redis-desktop-manager-bin/
 
 ## Other Linux
 
