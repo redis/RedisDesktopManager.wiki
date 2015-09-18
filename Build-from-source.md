@@ -24,7 +24,7 @@ mv qt.conf qt.backup
 ## Build on OS X
 1. Install XCode with xcode build tools
 2. Build RDM dependencies `cd ./src && ./configure`
-3. Install [Qt 5.4](http://www.qt.io/download-open-source/#section-2)
+3. Install [Qt 5.5](http://www.qt.io/download-open-source/#section-2)
 4. Open ./src/rdm.pro in Qt Creator
 5. Run build
 
