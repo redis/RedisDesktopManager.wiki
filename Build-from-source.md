@@ -28,11 +28,10 @@ mv qt.conf qt.backup
 4. Open ./src/rdm.pro in Qt Creator
 5. Run build
 
-## Build on Windows [Outdated] ##
-1. Install [Visual Studio Express 2012](http://www.microsoft.com/en-in/download/details.aspx?id=34673)
-
-_Note: Version of Visual Studio is important, because RDM has prebuilded windows libraries only for msvc2012._
-
-2. Install [Qt 5.4](http://www.qt.io/download-open-source/#section-2)
+## Build on Windows [work in progress] ##
+1. Install Visual Studio 2013 Community with Update 5
+2. Download Nuget command line tool
+...
+2. Install [Qt 5.4+](http://www.qt.io/download-open-source/#section-2)
 3. Open ./src/rdm.pro in Qt Creator
 4. Run build
