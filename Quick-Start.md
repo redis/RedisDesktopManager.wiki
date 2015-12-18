@@ -49,7 +49,7 @@ If you want to connect to redis-server with SSL you need to enable SSL on the se
 SSH tab is supposed to allow you using SSH tunnel. It's useful if your redis-server is not publicly accessible via a network.
 To use SSH tunnel select checkbox "Use SSH Tunnel". There are different security options: you can use a plain password or openssh private key. 
 
-NOTE: Your private key is must be in .pem formate
+*NOTE for Windows users:* Your private key is must be in .pem formate.
 
 <img src="http://redisdesktop.com/docs/rdm_ssh.png" height="400" />
 
