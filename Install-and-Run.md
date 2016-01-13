@@ -30,7 +30,7 @@ brew cask install rdm
 
 After installation Redis Desktop Manager will be available in main menu.
 
-Note: You may need the libicu52 package available from launchpad
+Note: You may need the libicu52 package available from launchpad[https://launchpad.net/ubuntu/+source/icu]
 
 ## Fedora
 [Build from source](https://github.com/uglide/RedisDesktopManager/wiki/Build-from-source#fedora) with automated bash script
