@@ -1,6 +1,6 @@
 ## Get source
 1. Install git
-2. Get source code: `git clone --recursive https://github.com/uglide/RedisDesktopManager.git rdm && cd ./rdm`
+2. Get source code: `git clone --recursive https://github.com/uglide/RedisDesktopManager.git -b 0.8.0 rdm && cd ./rdm`
 
 ## Build on Linux
 ### Ubuntu
