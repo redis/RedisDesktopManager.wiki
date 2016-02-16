@@ -36,8 +36,8 @@ Note: You may need the libicu52 package available from launchpad[https://launchp
 [Build from source](https://github.com/uglide/RedisDesktopManager/wiki/Build-from-source#fedora) with automated bash script
 
 ## ArchLinux
-Unofficial package - https://aur.archlinux.org/packages/redis-desktop-manager-bin/
+Package - https://aur.archlinux.org/packages/redis-desktop-manager/
 
-## Other Linux
+## Other platforms
 
 You can [build Redis Desktop Manager from source](https://github.com/uglide/RedisDesktopManager/wiki/Build-from-source).
