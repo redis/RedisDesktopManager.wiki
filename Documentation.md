@@ -1,1 +1,1 @@
-See [[Home]]
+### Moved to [http://docs.redisdesktop.com/en/latest/]()
