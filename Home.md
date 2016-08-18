@@ -1,1 +1,1 @@
-### Moved to [http://docs.redisdesktop.com/en/latest/]()
+### Moved to http://docs.redisdesktop.com/en/latest/
